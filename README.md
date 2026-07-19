@@ -1,7 +1,6 @@
 # Multi-Agent Support Copilot — AI PM Portfolio Project
 
-**Live demo:** https://YOUR-USERNAME.github.io/support-copilot-demo/
-*(update this link after enabling GitHub Pages)*
+**Live demo:** https://jessicaofoh.github.io/support-copilot-demo/
 
 A working demo of an agentic architecture for customer support at 5,000+ tickets/day: fast triage, specialist agents in parallel, citation-required auto-responses, and SLA monitoring — designed for graceful failure.
 
