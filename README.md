@@ -2,6 +2,8 @@
 
 **Live demo:** https://jessicaofoh.github.io/support-copilot-demo/
 
+**Architecture:** the full design document — agents, workflow, failure modes, and evals, with diagrams — is in [ARCHITECTURE.md](./ARCHITECTURE.md).
+
 A working demo of an agentic architecture for customer support at 5,000+ tickets/day: fast triage, specialist agents in parallel, citation-required auto-responses, and SLA monitoring — designed for graceful failure.
 
 Built by **Jessica Ofoh** · ofohjessica@gmail.com
